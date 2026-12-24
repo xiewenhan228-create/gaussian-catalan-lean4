@@ -6,11 +6,13 @@
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-green.svg)](LICENSE)
 [![Manuscript: CC BY 4.0](https://img.shields.io/badge/Paper_License-CC_BY_4.0-lightgrey.svg)](paper/gaussian_catalan_atg.pdf)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25576215.svg)](https://doi.org/10.5281/zenodo.25576215)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-24-000233.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000233)
 
 - **Author**: Wenhan Xie (Independent Researcher, Langfang, Hebei, China, `xiewenhan228@gmail.com`, ORCID: `0009-0003-1037-3361`)
 - **Toolchain**: `leanprover/lean4:v4.37.1` (`Lake 5.0.0`, 100% self-contained in core `Init`, zero Mathlib or third-party dependencies)
 - **Repository**: `https://github.com/xiewenhan228-create/gaussian-catalan-lean4`
 - **Zenodo DOI**: [`10.5281/zenodo.25576215`](https://doi.org/10.5281/zenodo.25576215)
+- **Palomar Registry**: [`PALOMAR-2026-12-24-000233`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000233&version=1)
 - **Manuscript**: [`paper/gaussian_catalan_atg.pdf`](paper/gaussian_catalan_atg.pdf) (pure `pdfLaTeX` source in [`paper/main.tex`](paper/main.tex))
 - **Multi-Kernel Replay Scope**: The recorded three-kernel replay (`Lean 4.37.1`, `con-ron`, and `nanoda`) verifies the nine selected `Comparator` proofs in `Solution.lean` (using only `[propext, Classical.choice, Quot.sound]`, zero `sorry`, zero custom `axiom`), where the six infinite-family theorems are unconditional and the three global theorems retain `CoverXGaussianSpec` and `FiniteGaussianSearchSpec` as explicit hypotheses; `FiniteGaussianSearchSpec` is evaluated separately via compiled `native_decide` in `GaussianCatalan/VerifiedCertificates.lean`.
 
